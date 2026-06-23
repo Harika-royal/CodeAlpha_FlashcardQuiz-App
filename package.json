@@ -1,0 +1,17 @@
+{
+  "name": "flashcard-quiz",
+  "version": "1.0.0",
+  "description": "A professional flashcard quiz web app with 3D flip animations, dark mode, categories, and localStorage persistence.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo \"No build step required — pure HTML/CSS/JS. Open index.html directly or run: npm start\""
+  },
+  "keywords": ["flashcards", "quiz", "learning", "education", "edtech"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
